@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Scalar Type Gating: code for lightweight type-aware interaction modelling in trajectory prediction"
+authors:
+  - family-names: Moshfeghi
+    given-names: Sonia
+    orcid: "https://orcid.org/0000-0001-9776-7248"
+  - family-names: Jang
+    given-names: Jinwoo
+  - family-names: Smyth
+    given-names: Andrew W.
+preferred-citation:
+  type: article
+  title: "Scalar Type Gating: Lightweight Type-Aware Interaction Modelling for Trajectory Prediction in Heterogeneous Urban Traffic"
+  authors:
+    - family-names: Moshfeghi
+      given-names: Sonia
+    - family-names: Jang
+      given-names: Jinwoo
+    - family-names: Smyth
+      given-names: Andrew W.
+  journal: "Engineering Applications of Artificial Intelligence"
+  year: 2026
+  notes: "Under review. Volume, pages and DOI to be added on publication."

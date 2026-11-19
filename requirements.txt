@@ -1,0 +1,15 @@
+# Tested with Python 3.10 and PyTorch 2.x (CUDA) on Windows; CPU also works for the analysis scripts.
+torch>=2.0
+numpy>=1.24
+pandas>=1.5
+matplotlib>=3.7
+pillow>=9.0
+scipy>=1.10
+# needed only for the Trajectron++ baseline (tsi/external/trajectron_pp)
+dill
+orjson
+tqdm
+seaborn
+tensorboardX
+# needed only for  scripts_preprocess.py --dataset cosmos --download
+huggingface_hub
