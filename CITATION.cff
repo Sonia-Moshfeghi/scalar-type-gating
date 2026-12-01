@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Scalar Type Gating: code for lightweight type-aware interaction modelling in trajectory prediction"
+title: "Scalar Type Gating for Parameter-Efficient Trajectory Prediction in Heterogeneous Urban Traffic"
 authors:
   - family-names: Moshfeghi
     given-names: Sonia
