@@ -2,8 +2,7 @@
 
 Code for the article
 
-> S. Moshfeghi, J. Jang, A. W. Smyth. *Scalar Type Gating: Lightweight Type-Aware Interaction
-> Modelling for Trajectory Prediction in Heterogeneous Urban Traffic.* Submitted to
+> S. Moshfeghi, J. Jang, A. W. Smyth. *Scalar Type Gating for Parameter-Efficient Trajectory Prediction in Heterogeneous Urban Traffic.* Submitted to
 > Engineering Applications of Artificial Intelligence, 2026.
 
 Scalar type gating adds type awareness to an attention-based interaction layer with one
