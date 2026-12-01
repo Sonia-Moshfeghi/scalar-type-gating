@@ -11,7 +11,7 @@ authors:
     given-names: Andrew W.
 preferred-citation:
   type: article
-  title: "Scalar Type Gating: Lightweight Type-Aware Interaction Modelling for Trajectory Prediction in Heterogeneous Urban Traffic"
+  title: "Scalar Type Gating for Parameter-Efficient Trajectory Prediction in Heterogeneous Urban Traffic"
   authors:
     - family-names: Moshfeghi
       given-names: Sonia
